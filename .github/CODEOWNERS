@@ -1,1 +1,4 @@
-/.github/workflows/** @j3hn
+# Every change requires a review from the human account.
+# AM8 (the machine account) is deliberately not a code owner, so its approval
+# can never satisfy the code-owner requirement.
+* @j3hn
